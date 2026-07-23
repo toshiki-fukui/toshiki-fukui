@@ -41,7 +41,7 @@ Platforms:   Qualcomm SoCs  Jetson  Raspberry Pi
 | Period | Role | Company |
 |--------|------|---------|
 | 2026/08 – | Embedded Robotics Software Engineer | Preferred Robotics |
-| 2024/04 – 2026/07 | Embedded Software Engineer | Sony Group / Sony Honda Mobility |
+| 2024/04 – 2026/07 | Embedded Software Engineer | Sony Group Corporation / Sony Honda Mobility |
 | 2022/11 – 2024/03 | Embedded Robotics Software Engineer (Part-time) | JAXA |
 
 ---
