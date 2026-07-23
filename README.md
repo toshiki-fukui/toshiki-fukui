@@ -7,11 +7,25 @@ Tokyo, Japan
 
 ## About
 
-I build software that makes AI work on real hardware — from perception pipelines and localization systems to edge AI deployment and system-level profiling on automotive and robotics platforms.
+Software engineer working at the intersection of AI and constrained, real-time hardware — spacecraft, autonomous vehicles, and robots.
 
-At **Sony Honda Mobility**, I led software integration for autonomous driving systems on Qualcomm SoCs, built HILS environments from scratch, and deployed custom AI models on Qualcomm HTP accelerators.
+At **Sony Honda Mobility**, I led autonomous driving software integration on Qualcomm SoCs — from real-vehicle validation to building the HILS environment from scratch — and deployed custom AI models on Qualcomm HTP accelerators.
 
 At **JAXA**, I developed stereo-camera preprocessing pipelines and robotic arm control systems for lunar exploration rovers.
+
+---
+
+## Engineering Identity
+
+I'm a **software engineer** whose domain happens to be the hardware boundary — not a hardware engineer who writes some code. My background is in AI/software (models, pipelines, algorithms); embedded systems, RTOS, and protocols like CAN/DDS are tools I picked up because that's where the software has to run to matter.
+
+The common thread across a lunar rover, an autonomous vehicle, and a mobile robot isn't the platform — it's the same problem in three different bodies: **closing the gap between an AI model that works in a notebook and one that runs correctly, in real time, on constrained hardware, where being wrong has physical consequences.**
+
+What that looks like in practice:
+
+- **Owns the full loop, not just integration** — from model training/optimization to deployment on the target accelerator (Qualcomm HTP) to end-to-end validation, including leading real-vehicle testing rather than handing off to a separate validation team.
+- **Builds infrastructure that doesn't exist yet** — the HILS environment at Sony Honda Mobility didn't exist before I built it; I don't wait for tooling to work around a gap.
+- **Domain-agnostic by design** — the same skill set transfers across spacecraft, vehicles, and robots because the actual expertise is "AI-on-constrained-real-time-systems," not any single platform's toolchain.
 
 ---
 
@@ -31,7 +45,7 @@ Languages:   C++  Python  Bash  Rust
 Systems:     Linux  Yocto  QNX  Adaptive AUTOSAR  ROS2  Docker
 AI/Vision:   PyTorch  TensorFlow  OpenCV  CUDA  YOLO
 Protocols:   CAN  Ethernet  DDS  SOME/IP  WebSocket
-Platforms:   Qualcomm SoCs  Jetson  Raspberry Pi
+Platforms:   Qualcomm SoCs  Raspberry Pi
 ```
 
 ---
@@ -40,9 +54,9 @@ Platforms:   Qualcomm SoCs  Jetson  Raspberry Pi
 
 | Period | Role | Company |
 |--------|------|---------|
-| 2026/08 – | Embedded Robotics Software Engineer | Preferred Robotics |
-| 2024/04 – 2026/07 | Embedded Software Engineer | Sony Group Corporation / Sony Honda Mobility |
-| 2022/11 – 2024/03 | Embedded Robotics Software Engineer (Part-time) | JAXA |
+| 2026/08 – | Embedded Software Engineer — Robotics | Preferred Robotics |
+| 2024/04 – 2026/07 | Embedded Software Engineer — Autonomous Driving (vehicle validation, HILS build, Qualcomm SoC) | Sony Group Corporation / Sony Honda Mobility |
+| 2022/11 – 2024/03 | Embedded Software Engineer (Part-time) — Lunar Rover | JAXA |
 
 ---
 
