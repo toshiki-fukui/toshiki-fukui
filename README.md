@@ -9,7 +9,7 @@ Tokyo, Japan
 
 Software engineer working at the intersection of AI and constrained, real-time hardware — spacecraft, autonomous vehicles, and robots.
 
-At **Sony Honda Mobility**, I led autonomous driving software integration on Qualcomm SoCs — from real-vehicle validation to building the HILS environment from scratch — and deployed custom AI models on Qualcomm HTP accelerators.
+At **Sony Honda Mobility**, I worked on End-to-End autonomous driving system development, leading development and deployment of perception and localization applications on Qualcomm SoCs — including custom AI models on the HTP accelerator — plus real-vehicle validation and building the HILS environment from scratch.
 
 At **JAXA**, I developed stereo-camera preprocessing pipelines and robotic arm control systems for lunar exploration rovers.
 
@@ -17,7 +17,7 @@ At **JAXA**, I developed stereo-camera preprocessing pipelines and robotic arm c
 
 ## Engineering Identity
 
-I'm a **software engineer** whose domain happens to be the hardware boundary — not a hardware engineer who writes some code. My background is in AI/software (models, pipelines, algorithms); embedded systems, RTOS, and protocols like CAN/DDS are tools I picked up because that's where the software has to run to matter.
+I'm a **software engineer** whose domain happens to be the hardware boundary. My background is in AI/software — models, pipelines, algorithms — and embedded systems, RTOS, and protocols like DDS/SOME-IP are tools I picked up because that's where the software has to run to matter.
 
 The common thread across a lunar rover, an autonomous vehicle, and a mobile robot isn't the platform — it's the same problem in three different bodies: **closing the gap between an AI model that works in a notebook and one that runs correctly, in real time, on constrained hardware, where being wrong has physical consequences.**
 
@@ -33,7 +33,7 @@ What that looks like in practice:
 
 - **Edge AI Deployment** — AI model integration on Qualcomm SoCs, runtime profiling, HTP accelerator optimization
 - **Perception & Localization** — Sensor pipelines, stereo camera processing, autonomous system validation
-- **Embedded Systems** — Linux/Yocto/QNX, Adaptive AUTOSAR, DDS/SOME/IP, CAN/Ethernet
+- **Embedded Systems** — Linux/Yocto/QNX, Adaptive AUTOSAR, DDS/SOME/IP, Ethernet/TCP/UDP/CAN
 - **Robotics** — ROS2, autonomous navigation, robotic arm control (JAXA lunar exploration project)
 
 ---
@@ -44,7 +44,7 @@ What that looks like in practice:
 Languages:   C++  Python  Bash  Rust
 Systems:     Linux  Yocto  QNX  Adaptive AUTOSAR  ROS2  Docker
 AI/Vision:   PyTorch  TensorFlow  OpenCV  CUDA  YOLO
-Protocols:   CAN  Ethernet  DDS  SOME/IP  WebSocket
+Protocols:   Ethernet  TCP/UDP  DDS  SOME/IP  WebSocket  CAN
 Platforms:   Qualcomm SoCs  Raspberry Pi
 ```
 
@@ -55,7 +55,7 @@ Platforms:   Qualcomm SoCs  Raspberry Pi
 | Period | Role | Company |
 |--------|------|---------|
 | 2026/08 – | Embedded Software Engineer — Robotics | Preferred Robotics |
-| 2024/04 – 2026/07 | Embedded Software Engineer — Autonomous Driving (vehicle validation, HILS build, Qualcomm SoC) | Sony Group Corporation / Sony Honda Mobility |
+| 2024/04 – 2026/07 | Embedded Software Engineer — Autonomous Driving (End-to-End AD system, perception/localization on Qualcomm SoC, vehicle validation, HILS build) | Sony Group Corporation / Sony Honda Mobility |
 | 2022/11 – 2024/03 | Embedded Software Engineer (Part-time) — Lunar Rover | JAXA |
 
 ---
