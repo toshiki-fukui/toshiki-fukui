@@ -60,6 +60,13 @@ Platforms:   Qualcomm SoCs  Raspberry Pi
 
 ---
 
+## Projects
+
+- **mobility_platform** *(private repo)* — A personal full-stack robotics platform: Yocto-based OS image, ROS 2 apps containerized with Podman, a GitOps-style OTA update agent (FOTA/SOTA), and Gazebo simulation (Husky + GPS/LiDAR). Applies the same end-to-end, build-the-missing-infrastructure approach outside of work.
+- **[news-digest-bot](https://github.com/toshiki-fukui/news-digest-bot)** — Twice-daily news digest bot that searches the web (including overseas sources) and delivers curated summaries via LINE.
+
+---
+
 ## Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-toshiki--fukui-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/toshiki-fukui/)
